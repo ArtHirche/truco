@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+.env
+
+# Client specific
+client/node_modules/
+client/dist/
+client/tmp/
+client/.env.local
+client/.env.development.local
+client/.env.test.local
+client/.env.production.local
+
+# Server specific
+server/node_modules/
+server/.env
